@@ -78,7 +78,7 @@ body{
     background-color: white;
     border: 3.67px solid black;
     border-radius: 23px;
-    box-shadow: 7px 8px 2px black;
+    box-shadow: 7px 8px black;
     z-index: 10;
     display: flex;
     align-items: center;
@@ -121,7 +121,7 @@ body{
     background-color: black;
 }
 .bg-image {
-    background-image: url("tlodziewczyna5.png");
+    background-image: url("tła\ i\ obrazki/tlodziewczyna5.png");
     width: 80%;
     max-width: 1400px;
     aspect-ratio: 16 / 9;
@@ -177,7 +177,7 @@ body{
     width: 100%;
     border: 7.6px solid black;
     border-radius: 30px;
-    box-shadow: 6px 7px 1px black;
+    box-shadow: 6px 7px black;
 }
 
 /* O MNIE */
@@ -186,7 +186,7 @@ body{
     max-width: 1400px;
     margin: 0 auto;
     height: 100vh;
-    background-image: url("biale.PNG");
+    background-image: url("tła\ i\ obrazki/biale.png");
     background-size: cover;
     background-position: center;
     position: relative;
@@ -203,7 +203,7 @@ body{
     width: 80%;
     border: 7.6px solid black;
     border-radius: 30px;
-    box-shadow: 6px 7px 1px black;
+    box-shadow: 6px 7px black;
 }
 .om-text {
     position: absolute;
@@ -215,4 +215,73 @@ body{
 }
 .om1{
     margin: 0px;
+}
+.bg-projekty {
+    width: 80%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 5% 0;
+
+    background-image: url("tła\ i\ obrazki/tlo1.png");
+    background-size: cover;
+    background-position: center;
+}
+.projekty-tytul {
+    width: 80%;
+    margin: 0 auto 30px;
+    font-size: 40px;
+}
+.projekty-grid {
+    display: grid;
+
+    grid-template-columns: 1.6fr 1.2fr 1fr 1fr;
+    grid-template-rows: 1.5fr 1fr;
+
+    grid-template-areas:
+        "a b b b"
+        "c c d e";
+
+    gap: 15px;
+
+    width: 72%;
+    aspect-ratio: 1.4 / 1;
+    margin: 0 auto;
+}
+.kafelek1 {
+    grid-area: a;
+}
+.kafelek2 {   
+    grid-area: b;
+}
+.kafelek3 {
+    grid-area: c;
+}
+.kafelek4 {
+    grid-area: d;
+}
+.kafelek5 {
+    grid-area: e;
+}
+.kafelek {
+    background-color: white;
+    border: 7.6px solid black;
+    border-radius: 30px;
+    box-shadow: 6px 7px black;
+    overflow: hidden;
+    min-width: 0;
+    min-height: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.kafelek img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.kafelek3 {
+    padding: 20px;
+    font-family: coco, sans-serif;
 }
