@@ -216,13 +216,15 @@ body{
 .om1{
     margin: 0px;
 }
+
+/* KARUZELA WSTYDU */
 .bg-projekty {
     width: 80%;
     max-width: 1400px;
     margin: 0 auto;
     padding: 5% 0;
 
-    background-image: url("tła\ i\ obrazki/tlo1.png");
+    background-image: url("tła i obrazki/tlo1.png");
     background-size: cover;
     background-position: center;
 }
@@ -230,6 +232,47 @@ body{
     width: 80%;
     margin: 0 auto 30px;
     font-size: 40px;
+}
+.karuzela {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+.slajd {
+    position: relative;
+    min-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    scroll-margin-top: 110px;
+}
+.strzalka {
+    width: 45px;
+    height: 45px;
+    background-color: white;
+    color: black;
+    border: 3px solid black;
+    border-radius: 50%;
+    box-shadow: 3px 4px black;
+    text-decoration: none;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: 0.2s;
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+}
+.strzalka:hover {
+    background-color: black;
+    color: white;
 }
 .projekty-grid {
     display: grid;
@@ -243,14 +286,17 @@ body{
 
     gap: 15px;
 
-    width: 72%;
+    width: 90%;
     aspect-ratio: 1.4 / 1;
+    margin: 0;
+    min-width: 0;
+    width: 85%;
     margin: 0 auto;
 }
 .kafelek1 {
     grid-area: a;
 }
-.kafelek2 {   
+.kafelek2 {
     grid-area: b;
 }
 .kafelek3 {
