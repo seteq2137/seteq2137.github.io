@@ -222,7 +222,6 @@ body{
     max-width: 1400px;
     margin: 0 auto;
     padding: 5% 0;
-
     background-image: url("tła i obrazki/tlo1.png");
     background-size: cover;
     background-position: center;
@@ -247,7 +246,7 @@ body{
     align-items: center;
     justify-content: center;
     padding: 10px;
-    scroll-margin-top: 110px;
+    scroll-margin-top: 15vh;
 }
 .strzalka {
     width: 45px;
