@@ -92,7 +92,7 @@ body{
 }
 .zawartoscnaglowka{
     position: relative;
-    display: flex; /* elementy obok siebie */
+    display: flex;
     align-items: center;
     width: 100%;
     z-index: 1;
@@ -180,7 +180,7 @@ body{
     box-shadow: 6px 7px black;
 }
 
-/* O MNIE */
+/* O MNIE ------------------------ */
 .bg-white {
     width: 80%;
     max-width: 1400px;
@@ -191,7 +191,6 @@ body{
     background-position: center;
     position: relative;
 }
-
 .om-image {
     position: absolute;
     top: 50%;
@@ -217,7 +216,7 @@ body{
     margin: 0px;
 }
 
-/* KARUZELA WSTYDU */
+/* KARUZELA WSTYDU ----------------------*/
 .bg-projekty {
     width: 80%;
     max-width: 1400px;
@@ -276,16 +275,12 @@ body{
 }
 .projekty-grid {
     display: grid;
-
     grid-template-columns: 1.6fr 1.2fr 1fr 1fr;
     grid-template-rows: 1.5fr 1fr;
-
     grid-template-areas:
         "a b b b"
         "c c d e";
-
     gap: 15px;
-
     width: 90%;
     aspect-ratio: 1.4 / 1;
     margin: 0;
@@ -295,6 +290,8 @@ body{
 }
 .kafelek1 {
     grid-area: a;
+    text-align: center;
+    font-size: 28px;
 }
 .kafelek2 {
     grid-area: b;
@@ -331,4 +328,157 @@ body{
     padding: 20px;
     font-family: coco, sans-serif;
 }
- 
+
+/* POCIĄGI -------------------------------- */
+
+.bg-pociagi {
+    width: 80%;
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 60px 0;
+}
+.pociagi-tytul {
+    width: 80%;
+    margin: 0 auto 30px;
+    font-size: 40px;
+}
+.pociagi-podtytul {
+    width: 80%;
+    margin: 10px auto 35px;
+    font-size: 14px;
+    color: gray;
+}
+.pociagi-kafelki {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+}
+.pociag-kafelek {
+    background-color: white;
+    border: 7.6px solid black;
+    border-radius: 30px;
+    box-shadow: 6px 7px black;
+    padding: 20px;
+    min-width: 0;
+}
+.pociag-lewy {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.pociag-prawy {
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.pociag-maly-tytul {
+    line-height: 1.3;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+.pociag-tekst {
+    font-size: 15px;
+    line-height: 1.5;
+}
+.pociag-zawartosc {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex: 1;
+}
+.pociag-obrazek {
+    width: 70%;
+    height: auto;
+    border: 3px solid black;
+    border-radius: 18px;
+    display: block;
+}
+.pociag-lista {
+    font-family: ladne;
+    font-size: 22px;
+    line-height: 1.5;
+    margin: 0;
+}
+/* DÓŁ ------------------------------ */
+.bg-kontakt {
+    width: 80%;
+    max-width: 1400px;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+    background-image: url("tła i obrazki/pocionganime.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.kontakt-ramka {
+    width: 80%;
+    height: 65%;
+    background-color: rgba(255, 255, 255, 0.25);
+    border: 5px solid black;
+    border-radius: 30px;
+    box-shadow: 6px 7px black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+}
+.kontakt-tytul {
+    font-size: 40px;
+    line-height: 1;
+    color: black;
+}
+.kontakt-opis {
+    width: 65%;
+    font-size: 22px;
+}
+.kontakt-przyciski {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.kontakt-email {
+    background-color: white;
+    color: black;
+    border: 3px solid black;
+    border-radius: 30px;
+    box-shadow: 4px 5px black;
+    padding: 12px 25px;
+    font-size: 17px;
+    text-decoration: none;
+}
+.kontakt-social {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    color: black;
+    border: 3px solid black;
+    border-radius: 50%;
+    box-shadow: 4px 5px black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: coco;
+    text-decoration: none;
+}
+.kontakt-email:hover,
+.kontakt-social:hover {
+    background-color: black;
+    color: white;
+}
+.stopka {
+    text-align: center;
+    font-size: 25px;
+    color: black;
+}
