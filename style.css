@@ -1,5 +1,7 @@
 * {
     box-sizing: border-box;
+}
+html {
     scroll-behavior: smooth;
 }
 body{
@@ -55,12 +57,13 @@ body{
 
 /* NAGLOWEK------------------- */
 .naglowek::before {
+    pointer-events: none;
     content: "";
     position: absolute;
     opacity: 0.2;
     top: 50%;
-    left: -2px;
-    width: 101%;
+    left: 0;
+    width: 100%;
     height: 4px;
     background-color: black;
     transform: translateY(-50%);
@@ -90,12 +93,13 @@ body{
     margin: 0 auto;
     background-color: white;
 }
-.zawartoscnaglowka{
+.zawartoscnaglowka {
     position: relative;
     display: flex;
     align-items: center;
+    justify-content: space-between;
     width: 100%;
-    z-index: 1;
+    z-index: 2;
 }
 .logo{
     width: 30px;
@@ -109,6 +113,50 @@ body{
     font-size: 25px;
     font-weight: 800;
     white-space: nowrap;
+}
+.naglowek-logo {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    white-space: nowrap;
+    color: black;
+    text-decoration: none;
+}
+.menu-naglowka {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-left: auto;
+    margin-right: 25%;
+}
+.menu-naglowka a {
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+    background-color: white;
+    padding: 5px;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+.menu-naglowka a:hover {
+    color: gray;
+}
+.naglowek-kontakt {
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: 10px 18px;
+    font-size: 13px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.2s;
+    margin-right: 3%;
+}
+.naglowek-kontakt:hover {
+    background-color: white;
+    color: black;
 }
 
 /* MAIN-------------------------------- */
@@ -158,7 +206,6 @@ body{
     color: white;
     border: 5.67px solid black;
     border-radius: 23px;
-    box-shadow: black;
     padding: 10px 20px;
     text-decoration: none;
     font-family:just;
@@ -185,30 +232,28 @@ body{
     width: 80%;
     max-width: 1400px;
     margin: 0 auto;
-    height: 100vh;
     background-image: url("tła\ i\ obrazki/biale.jpg");
     background-size: cover;
     background-position: center;
     position: relative;
+    padding: 10% 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12%;
 }
 .om-image {
-    position: absolute;
-    top: 50%;
-    left: 28%;
-    transform: translate(-50%, -50%);
-    width: 30%;
+    width: 24%;
+    order: -1;
 }
 .om-ja{
-    width: 80%;
+    width: 100%;
     border: 7.6px solid black;
     border-radius: 30px;
     box-shadow: 6px 7px black;
+    display: block;
 }
 .om-text {
-    position: absolute;
-    top: 50%;
-    left: 53%;
-    transform: translateY(-50%);
     width: 35%;
     font-size: 15px;
 }
@@ -238,6 +283,7 @@ body{
     overflow-x: auto;
     scroll-behavior: smooth;
     scrollbar-width: none;
+    scroll-snap-type: x mandatory;
 }
 .slajd {
     position: relative;
@@ -247,6 +293,7 @@ body{
     justify-content: center;
     padding: 10px;
     scroll-margin-top: 20vh;
+    scroll-snap-align: start;
 }
 .strzalka {
     width: 45px;
@@ -280,9 +327,7 @@ body{
         "a b b b"
         "c c d e";
     gap: 15px;
-    width: 90%;
     aspect-ratio: 1.4 / 1;
-    margin: 0;
     min-width: 0;
     width: 85%;
     margin: 0 auto;
@@ -326,6 +371,11 @@ body{
 .kafelek3 {
     padding: 20px;
     font-family: coco, sans-serif;
+    font-size: 15px;
+    line-height: 1.4;
+}
+.kafelek3 p {
+    margin: 0;
 }
 
 /* POCIĄGI -------------------------------- */
@@ -335,19 +385,22 @@ body{
     max-width: 1400px;
     margin: 0 auto;
     background-color: white;
-    padding-top: 30px;
-    padding-bottom: 60px;
+    padding-top: 4%;
+    padding-bottom: 6%;
+    position: relative;
+}
+.kotwica {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 1px;
+    height: 1px;
+    scroll-margin-top: 50vh;
 }
 .pociagi-tytul {
     width: 80%;
-    margin: 0 auto 30px;
+    margin: 0 auto 35px;
     font-size: 40px;
-}
-.pociagi-podtytul {
-    width: 80%;
-    margin: 10px auto 35px;
-    font-size: 14px;
-    color: gray;
 }
 .pociagi-kafelki {
     width: 80%;
@@ -364,13 +417,13 @@ body{
     min-width: 0;
 }
 .pociag-lewy {
-    width: 35%;
+    flex: 35;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
 }
 .pociag-prawy {
-    width: 65%;
+    flex: 65;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -389,7 +442,6 @@ body{
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-    flex: 1;
 }
 .pociag-obrazek {
     width: 70%;
@@ -397,6 +449,8 @@ body{
     border: 3px solid black;
     border-radius: 18px;
     display: block;
+    min-width: 0;
+    object-fit: contain;
 }
 .pociag-lista {
     font-family: ladne;
@@ -404,7 +458,9 @@ body{
     line-height: 1.5;
     margin: 0;
 }
+
 /* DÓŁ ------------------------------ */
+
 .bg-kontakt {
     width: 80%;
     max-width: 1400px;
@@ -417,12 +473,13 @@ body{
     flex-direction: column;
     align-items: center;
     justify-content: space-evenly;
+    padding: 5% 0;
 }
 .kontakt-ramka {
     width: 80%;
     height: 65%;
     background-color: rgba(255, 255, 255, 0.25);
-    border: 5px solid black;
+    border: 7.6px solid black;
     border-radius: 30px;
     box-shadow: 6px 7px black;
     display: flex;
@@ -447,6 +504,8 @@ body{
     align-items: center;
     justify-content: center;
     gap: 20px;
+    flex-wrap: wrap;
+    max-width: 100%;
 }
 .kontakt-email {
     background-color: white;
@@ -471,6 +530,14 @@ body{
     justify-content: center;
     font-family: coco;
     text-decoration: none;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+.spoti {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
 }
 .kontakt-email:hover,
 .kontakt-social:hover {
